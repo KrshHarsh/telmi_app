@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "122263317016",
+    "project_id": "mytelmi-76fdc",
+    "storage_bucket": "mytelmi-76fdc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:122263317016:android:899f8e45ac2ee5832f716d",
+        "android_client_info": {
+          "package_name": "com.app.tellmeandroid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpuKdMpWQC0uXu74sGDxlwLAqTdHF77QM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:122263317016:android:989fc355637c2e5f2f716d",
+        "android_client_info": {
+          "package_name": "com.elbaz.tellmeandroid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpuKdMpWQC0uXu74sGDxlwLAqTdHF77QM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

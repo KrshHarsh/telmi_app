@@ -1,0 +1,252 @@
+name: tellme
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+6
+
+environment:
+  sdk: ^3.6.2
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.6
+  get: ^4.7.2
+  path_provider: ^2.0.15
+  shared_preferences:
+  fluttertoast: ^8.2.12
+  intl :
+  provider: ^6.1.2
+  flutter_localization:
+  image_picker: ^1.1.2
+  permission_handler: ^11.3.1
+  firebase_core: ^3.2.0
+  firebase_storage:
+  file_picker: ^8.0.6
+  cloud_firestore: ^5.1.0
+  firebase_auth: ^5.1.3
+  firebase_database: ^11.0.3
+  just_audio: ^0.10.2
+  in_app_purchase: ^3.2.0
+  record: ^4.0.1
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^4.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  generate: true
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/Images/
+    - assets/Images/Home_Screen/
+    - assets/Images/Medicines/
+    - assets/Images/Machines/
+    - assets/Images/Cleaning/
+    - assets/Images/City/
+    - assets/Images/Transport/
+    - assets/Images/Food/
+    - assets/Images/Clothes/
+    - assets/Images/Hygene/
+    - assets/Images/Emotions/
+    - assets/Images/Food/Drinks/
+    - assets/Images/Food/Fruits/
+    - assets/Images/Food/Second_Hot_Dog/
+    - assets/Images/Food/Soup/
+    - assets/Images/Food/Sweets/
+    - assets/Images/Food/Vegetables/
+    - assets/Audios/
+    - assets/Audios/Medicines/
+    - assets/Audios/Machines/
+    - assets/Audios/Cleaning/
+    - assets/Audios/City/
+    - assets/Audios/Transport/
+    - assets/Audios/Clothes/
+    - assets/Audios/Food/
+    - assets/Audios/Hygene/
+    - assets/Audios/Emotions/
+    - assets/Audios/Food/Drinks/
+    - assets/Audios/Food/Fruits/
+    - assets/Audios/Food/Hot Dog/
+    - assets/Audios/Food/Sweets/
+    - assets/Audios/Food/Soup/
+    - assets/Audios/Food/Vegetables/
+    - assets/Audios/Cleaning/English/
+    - assets/Audios/Food/Drinks/English/
+    - assets/Audios/Food/English/
+    - assets/Audios/Food/Fruits/English/
+    - assets/Audios/Food/Hot Dog/English/
+    - assets/Audios/Food/Soup/English/
+    - assets/Audios/Food/Sweets/English/
+    - assets/Audios/Food/Vegetables/English/
+    - assets/Audios/Machines/English/
+    - assets/Audios/Transport/English/
+    - assets/Audios/City/English/
+    - assets/Audios/Clothes/English/
+    - assets/Audios/Emotions/English/
+    - assets/Audios/Hygene/English/
+    - assets/Audios/Medicines/English/
+    - assets/Audios/Cleaning/Italian/
+    - assets/Audios/Machines/Italian/
+    - assets/Audios/Transport/Italian/
+    - assets/Audios/City/Italian/
+    - assets/Audios/Food/Italian/
+    - assets/Audios/Clothes/Italian/
+    - assets/Audios/Emotions/Italian/
+    - assets/Audios/Medicines/Italian/
+    - assets/Audios/Food/Drinks/Italian/
+    - assets/Audios/Food/Fruits/Italian/
+    - assets/Audios/Food/Hot Dog/Italian/
+    - assets/Audios/Food/Sweets/Italian/
+    - assets/Audios/Food/Vegetables/Italian/
+    - assets/Audios/Food/Soup/Italian/
+    - assets/Audios/Hygene/Italian/
+    - assets/Audios/City/Hindi/
+    - assets/Audios/Cleaning/Hindi/
+    - assets/Audios/Clothes/Hindi/
+    - assets/Audios/Emotions/Hindi/
+    - assets/Audios/Hygene/Hindi/
+    - assets/Audios/Machines/Hindi/
+    - assets/Audios/Medicines/Hindi/
+    - assets/Audios/Transport/Hindi/
+    - assets/Audios/Food/Drinks/Hindi/
+    - assets/Audios/Food/Fruits/Hindi/
+    - assets/Audios/Food/Hot Dog/Hindi/
+    - assets/Audios/Food/Hindi/
+    - assets/Audios/Food/Soup/Hindi/
+    - assets/Audios/Food/Sweets/Hindi/
+    - assets/Audios/Food/Vegetables/Hindi/
+    - assets/Audios/chinese/
+    - assets/Audios/chinese/1_cleaning and chores/
+    - assets/Audios/chinese/2_family and emotions/
+    - assets/Audios/chinese/3_clothing/
+    - assets/Audios/chinese/4_hygiene and care/
+    - assets/Audios/chinese/5_health and medicine/
+    - assets/Audios/chinese/6_application and devices/
+    - assets/Audios/chinese/7_transport/
+    - assets/Audios/chinese/8_places and shopping/
+    - assets/Audios/chinese/9_drinks/
+    - assets/Audios/chinese/10_fruits/
+    - assets/Audios/chinese/11_meats and dishes/
+    - assets/Audios/chinese/12_soups/
+    - assets/Audios/chinese/13_desserts and sweets/
+    - assets/Audios/chinese/14_vegetables/
+    - assets/Audios/chinese/food/
+    - assets/Audios/french/
+    - assets/Audios/french/1_cleaning and chores/
+    - assets/Audios/french/2_family and emotions/
+    - assets/Audios/french/3_clothing/
+    - assets/Audios/french/4_hygiene and care/
+    - assets/Audios/french/5_health and medicine/
+    - assets/Audios/french/6_application and devices/
+    - assets/Audios/french/7_transport/
+    - assets/Audios/french/8_places and shopping/
+    - assets/Audios/french/9_drinks/
+    - assets/Audios/french/10_fruits/
+    - assets/Audios/french/11_meats and dishes/
+    - assets/Audios/french/12_soups/
+    - assets/Audios/french/13_desserts and sweets/
+    - assets/Audios/french/14_vegetables/
+    - assets/Audios/french/food/
+    - assets/Audios/german/1_cleaning and chores/
+    - assets/Audios/german/2_family and emotions/
+    - assets/Audios/german/3_clothing/
+    - assets/Audios/german/4_hygiene and care/
+    - assets/Audios/german/5_health and medicine/
+    - assets/Audios/german/6_application and devices/
+    - assets/Audios/german/7_transport/
+    - assets/Audios/german/8_places and shopping/
+    - assets/Audios/german/9_drinks/
+    - assets/Audios/german/10_fruits/
+    - assets/Audios/german/11_meats and dishes/
+    - assets/Audios/german/12_soups/
+    - assets/Audios/german/13_desserts and sweets/
+    - assets/Audios/german/14_vegetables/
+    - assets/Audios/german/food/
+    - assets/Audios/spanish/
+    - assets/Audios/spanish/1_cleaning and chores/
+    - assets/Audios/spanish/2_family and emotions/
+    - assets/Audios/spanish/3_clothing/
+    - assets/Audios/spanish/4_hygiene and care/
+    - assets/Audios/spanish/5_health and medicine/
+    - assets/Audios/spanish/6_application and devices/
+    - assets/Audios/spanish/7_transport/
+    - assets/Audios/spanish/8_places and shopping/
+    - assets/Audios/spanish/9_drinks/
+    - assets/Audios/spanish/10_fruits/
+    - assets/Audios/spanish/11_meats and dishes/
+    - assets/Audios/spanish/12_soups/
+    - assets/Audios/spanish/13_desserts and sweets/
+    - assets/Audios/spanish/14_vegetables/
+    - assets/Audios/spanish/food/
+
+  #   - images/a_dot_ham.jpeg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/assets-and-images/#resolution-aware
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/assets-and-images/#from-packages
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/custom-fonts/#from-packages
